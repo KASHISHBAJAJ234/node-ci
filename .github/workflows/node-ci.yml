@@ -29,5 +29,6 @@ jobs:
       - name: Run tests
         run: npm test
 
-      - name: Start app
-        run: npm start 
+      - name: Run compiled app (smoke test)
+        run: node dist/index.js
+
